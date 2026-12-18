@@ -17,4 +17,4 @@ Python, pandas, matplotlib y Jupyter en VS Code.
 - ford.csv: datos.
 
 ## Tablero en Power BI
-![tablero](tablero.png)
+![tablero](tablero_ford.png)
