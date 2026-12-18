@@ -15,3 +15,6 @@ Python, pandas, matplotlib y Jupyter en VS Code.
 ## Archivos
 - analisis.ipynb: notebook con el análisis.
 - ford.csv: datos.
+
+## Tablero en Power BI
+![tablero](tablero.png)
